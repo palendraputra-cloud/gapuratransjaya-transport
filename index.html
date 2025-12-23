@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PO GAPURA TRANS JAYA - Official Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;700&display=swap');
+        
+        body { 
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        .font-brand { font-family: 'Cinzel', serif; }
+        .gold-text { color: #D4AF37; }
+
+        .bg-dark-glass {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,1) 100%);
+        }
+
+        .btn-premium {
+            background: linear-gradient(45deg, #b8860b, #d4af37);
+            color: black;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-premium:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .aspect-square-box {
+            position: relative;
+            width: 100%;
+            padding-bottom: 100%;
+            overflow: hidden;
+            border: 2px solid #D4AF37;
+        }
+
+        .aspect-square-box img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.5s ease;
+        }
+
+        .ticket-visual {
+            background: linear-gradient(135deg, #1a1a1a 0%, #050505 100%);
+            border: 2px solid #D4AF37;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ticket-punch {
+            width: 30px;
+            height: 30px;
+            background: #000;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .agency-card {
+            background: rgba(20, 20, 20, 0.5);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        select option { background-color: #111; color: #fff; }
+        input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1); }
+        
+        select::-webkit-scrollbar { width: 5px; }
+        select::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-black/95 border-b border-zinc-900 backdrop-blur-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-crown gold-text text-xl"></i>
+                <span class="text-xl md:text-2xl font-brand font-bold tracking-tighter uppercase">Gapura <span class="gold-text">Trans Jaya</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-400">
+                <a href="#home" class="hover:text-amber-500 transition">Beranda</a>
+                <a href="#agen" class="hover:text-amber-500 transition">Lokasi Agen</a>
+                <a href="#galeri" class="hover:text-amber-500 transition">Armada</a>
+                <a href="#tiket" class="bg-amber-600 px-5 py-2 text-black rounded-sm hover:bg-amber-500 transition">Booking Tiket</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="relative h-[60vh] flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0">
+            <img src="https://files.catbox.moe/k0qvz4.jpg" class="w-full h-full object-cover opacity-40" alt="Bus Utama">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-4xl md:text-7xl font-brand font-bold mb-4 leading-tight uppercase tracking-wider">The Sovereign <br><span class="gold-text">Voyage</span></h1>
+            <p class="text-zinc-400 max-w-xl mx-auto text-xs md:text-sm font-light tracking-[0.3em] uppercase">Eksklusivitas Dalam Setiap Perjalanan</p>
+        </div>
+    </section>
+
+    <!-- Lokasi Agen Section -->
+    <section id="agen" class="py-24 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="gold-text text-[9px] font-bold tracking-[0.6em] uppercase mb-2">Network Expansion</h3>
+                <h2 class="text-3xl font-brand mb-4 uppercase">Lokasi Agen Resmi</h2>
+                <div class="w-16 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="agency-card p-6 rounded-sm">
+                    <h4 class="gold-text font-brand text-lg mb-4 uppercase flex items-center"><i class="fas fa-map-marker-alt mr-3"></i> SUMATERA</h4>
+                    <ul class="text-[10px] text-zinc-400 space-y-2 uppercase tracking-widest leading-relaxed">
+                        <li>• Loket Bangkinang (Kampar)</li>
+                        <li>• Loket Payung Sekaki (Pekanbaru)</li>
+                        <li>• Loket Anak Air (Padang)</li>
+                        <li>• Agen Bareh Solok (Solok)</li>
+                        <li>• Loket Rajabasa (Lampung)</li>
+                    </ul>
+                </div>
+                <div class="agency-card p-6 rounded-sm">
+                    <h4 class="gold-text font-brand text-lg mb-4 uppercase flex items-center"><i class="fas fa-map-marker-alt mr-3"></i> BANTEN</h4>
+                    <ul class="text-[10px] text-zinc-400 space-y-2 uppercase tracking-widest leading-relaxed">
+                        <li>• Terminal Merak (Cilegon)</li>
+                        <li>• Terminal Pakupatan (Serang)</li>
+                        <li>• Terminal Poris Plawad (Tangerang)</li>
+                        <li>• Terminal BSD (Tangsel)</li>
+                        <li>• Terminal Labuan (Pandeglang)</li>
+                    </ul>
+                </div>
+                <div class="agency-card p-6 rounded-sm">
+                    <h4 class="gold-text font-brand text-lg mb-4 uppercase flex items-center"><i class="fas fa-map-marker-alt mr-3"></i> JAWA BARAT</h4>
+                    <ul class="text-[10px] text-zinc-400 space-y-2 uppercase tracking-widest leading-relaxed">
+                        <li>• Agen Cileunyi (Bandung)</li>
+                        <li>• Agen Bekasi Timur (Bulak Kapal)</li>
+                        <li>• Agen Terminal Klari (Karawang)</li>
+                        <li>• Agen Baranangsiang (Bogor)</li>
+                        <li>• Agen Prujakan (Cirebon)</li>
+                    </ul>
+                </div>
+                <div class="agency-card p-6 rounded-sm">
+                    <h4 class="gold-text font-brand text-lg mb-4 uppercase flex items-center"><i class="fas fa-map-marker-alt mr-3"></i> JAWA TENGAH</h4>
+                    <ul class="text-[10px] text-zinc-400 space-y-2 uppercase tracking-widest leading-relaxed">
+                        <li>• Terminal Tirtonadi (Solo)</li>
+                        <li>• Terminal Giri Adipura (Wonogiri)</li>
+                        <li>• Terminal Tegal</li>
+                        <li>• Terminal Purwodadi</li>
+                        <li>• Terminal Purbalingga</li>
+                    </ul>
+                </div>
+                <div class="agency-card p-6 rounded-sm">
+                    <h4 class="gold-text font-brand text-lg mb-4 uppercase flex items-center"><i class="fas fa-map-marker-alt mr-3"></i> JAWA TIMUR</h4>
+                    <ul class="text-[10px] text-zinc-400 space-y-2 uppercase tracking-widest leading-relaxed">
+                        <li>• Terminal Purabaya (Bungurasih)</li>
+                        <li>• Terminal Arjosari (Malang)</li>
+                        <li>• Terminal Purbaya (Madiun)</li>
+                        <li>• Terminal Kertajaya (Mojokerto)</li>
+                        <li>• Terminal Brawijaya (Banyuwangi)</li>
+                    </ul>
+                </div>
+                <div class="agency-card p-6 rounded-sm border-dashed border-amber-600/20 flex flex-col justify-center items-center text-center">
+                    <i class="fas fa-crown gold-text text-2xl mb-4"></i>
+                    <p class="text-[9px] text-zinc-500 uppercase tracking-[0.3em]">Official Travel Partner</p>
+                    <p class="text-[10px] gold-text font-bold uppercase mt-2">Born To Be Royal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (1:1 Ratio) -->
+    <section id="galeri" class="py-20 bg-zinc-950">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h3 class="gold-text text-[9px] font-bold tracking-[0.6em] uppercase mb-2">Our Masterpiece</h3>
+                <h2 class="text-3xl font-brand mb-4 uppercase">Visual Armada</h2>
+                <div class="w-16 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+
+            <div class="max-w-[450px] mx-auto">
+                <div class="aspect-square-box group shadow-[0_0_50px_rgba(212,175,55,0.1)]">
+                    <img src="https://files.catbox.moe/nlyfb2.jpg" alt="Gapura Trans Jaya Sultan Class 1:1">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8">
+                        <p class="gold-text text-[10px] font-bold tracking-[0.4em] uppercase mb-1">Luxury Edition</p>
+                        <h4 class="text-xl font-brand text-white uppercase tracking-tighter">Sultan Class Series</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="tiket" class="py-24 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto bg-dark-glass p-6 md:p-16 rounded-sm shadow-2xl">
+                <div class="text-center mb-12 border-b border-zinc-900 pb-10">
+                    <h2 class="text-3xl font-brand gold-text uppercase tracking-widest mb-2">Reservasi Resmi</h2>
+                    <p class="text-[9px] text-zinc-500 uppercase tracking-[0.5em]">Tentukan unit dan tujuan akhir Anda</p>
+                </div>
+
+                <form id="bookingForm" class="space-y-10">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                        
+                        <!-- ASAL KEBERANGKATAN -->
+                        <div class="space-y-4">
+                            <label class="text-[9px] uppercase tracking-[0.3em] font-bold text-zinc-500">Asal Keberangkatan</label>
+                            <select id="origin" required class="bg-transparent border-b border-zinc-800 w-full py-3 outline-none text-sm text-white focus:border-amber-500 transition">
+                                <option value="" disabled selected>Pilih Terminal Keberangkatan</option>
+                                <optgroup label="JAWA BARAT">
+                                    <option>Bandung</option><option>Cimahi</option><option>Bekasi</option><option>Bekasi Timur</option><option>Bekasi Barat</option><option>Karawang</option><option>Purwakarta</option><option>Subang</option><option>Cikampek</option><option>Cikarang</option><option>Cibitung</option><option>Tambun</option><option>Cikarang Barat</option><option>Cikarang Timur</option><option>Bogor</option><option>Bogor Baranangsiang</option><option>Depok</option><option>Sukabumi</option><option>Cianjur</option><option>Garut</option><option>Tasikmalaya</option><option>Banjar</option><option>Sumedang</option><option>Majalengka</option><option>Kuningan</option><option>Cirebon</option><option>Cirebon Prujakan</option><option>Indramayu</option><option>Jatibarang</option><option>Haurgeulis</option><option>Losarang</option><option>Palimanan</option><option>Sumber</option><option>Jatiwangi</option><option>Rajagaluh</option><option>Cileunyi</option><option>Rancaekek</option><option>Padalarang</option><option>Lembang</option><option>Cibadak (Sukabumi)</option>
+                                </optgroup>
+                                <optgroup label="BANTEN & TANGERANG">
+                                    <option>Terminal Merak (Cilegon)</option><option>Terminal Pakupatan (Serang)</option><option>Terminal Labuan (Pandeglang)</option><option>Terminal Mandala / Rangkasbitung (Lebak)</option><option>Terminal Poris Plawad (Kota Tangerang)</option><option>Terminal Cimone (Kota Tangerang)</option><option>Terminal Ciledug (Kota Tangerang)</option><option>Terminal BSD (Tangerang Selatan)</option><option>Terminal Pondok Cabe (Tangsel)</option><option>Terminal Serpong</option><option>Terminal Balaraja (Kab. Tangerang)</option><option>Terminal Cikupa</option><option>Terminal Tigaraksa</option><option>Terminal Pasar Kemis</option><option>Terminal Jayanti</option><option>Terminal Curug</option><option>Terminal Kronjo</option><option>Terminal Maja (Lebak)</option><option>Terminal Cipanas (Lebak)</option><option>Terminal Bayah</option><option>Terminal Cikotok</option><option>Terminal Malingping</option><option>Terminal Pandeglang</option><option>Terminal Menes</option><option>Terminal Saketi</option><option>Terminal Bojong</option><option>Terminal Cibaliung</option><option>Terminal Carita</option><option>Terminal Anyer</option><option>Terminal Labuan Bajo Pandeglang</option>
+                                </optgroup>
+                                <optgroup label="SUMATERA">
+                                    <option>Terminal Bangkinang – Kampar</option><option>Terminal Payung Sekaki – Pekanbaru</option><option>Terminal Dumai – Dumai</option><option>Terminal Gerbangsari – Indragiri Hulu</option><option>Terminal Anak Air – Padang</option><option>Terminal Jati Pariaman – Pariaman</option><option>Terminal Simpang Aur – Bukittinggi</option><option>Terminal Bareh Solok – Solok</option><option>Terminal Kiliran Jao – Sijunjung</option><option>Terminal Amplas – Medan</option><option>Terminal Pinang Baris – Medan</option><option>Terminal Padang Bulan – Labuhanbatu</option><option>Terminal Branti – Lampung Selatan</option><option>Terminal Menggala – Tulang Bawang</option><option>Terminal Kotaagung – Tanggamus</option><option>Terminal Panjang – Bandar Lampung</option><option>Terminal Rajabasa – Bandar Lampung</option>
+                                </optgroup>
+                                <optgroup label="JAWA TENGAH">
+                                    <option>Terminal Baturetno</option><option>Terminal Bobotsari</option><option>Terminal Bukateja</option><option>Terminal Cangkiran</option><option>Terminal Cepu</option><option>Terminal Dhaksinarga</option><option>Terminal Giri Adipura</option><option>Terminal Jatisrono</option><option>Terminal Mandiraja</option><option>Terminal Matesih</option><option>Terminal Pilangsari</option><option>Terminal Pracimantoro</option><option>Terminal Purbalingga</option><option>Terminal Purwantoro</option><option>Terminal Purwodadi</option><option>Terminal Tegal</option><option>Terminal Tirtonadi</option><option>Terminal Wonogiri Kota</option>
+                                </optgroup>
+                                <optgroup label="JAWA TIMUR">
+                                    <option>Arjosari – Malang</option><option>Landungsari – Malang</option><option>Hamid Rusdi – Malang</option><option>Brawijaya – Banyuwangi</option><option>Bunder – Gresik</option><option>Lamongan – Lamongan</option><option>Kertajaya – Mojokerto</option><option>Maospati – Magetan</option><option>Untung Suropati – Pasuruan</option><option>Situbondo – Situbondo</option><option>Batu – Kota Batu</option><option>Purabaya (Bungurasih) – Sidoarjo</option><option>Rajekwesi – Bojonegoro</option><option>Purbaya – Madiun</option><option>Kambang Putih – Tuban</option><option>Patria – Blitar</option><option>Tamanan – Kediri</option><option>Bayuangga – Probolinggo</option><option>Pacitan – Pacitan</option><option>Pandaan – Pasuruan</option><option>Tawang Alun – Jember</option><option>Kalianget – Sumenep</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <!-- TUJUAN AKHIR -->
+                        <div class="space-y-4">
+                            <label class="text-[9px] uppercase tracking-[0.3em] font-bold text-zinc-500">Tujuan Akhir</label>
+                            <select id="destination" required class="bg-transparent border-b border-zinc-800 w-full py-3 outline-none text-sm text-white focus:border-amber-500 transition">
+                                <option value="" disabled selected>Pilih Terminal Tujuan</option>
+                            </select>
+                        </div>
+
+                        <div class="space-y-4">
+                            <label class="text-[9px] uppercase tracking-[0.3em] font-bold text-zinc-500">Unit Armada (Julukan)</label>
+                            <select id="busUnit" required class="bg-transparent border-b border-zinc-800 w-full py-3 outline-none text-sm text-white focus:border-amber-500 transition">
+                                <option value="" disabled selected>Pilih Nama Unit Bus</option>
+                                <option>SENSATION PRIMADONA</option><option>SENOPATI</option><option>NEW SELEBRITIS</option><option>BUTTERFLY</option>
+                                <option>Twilight</option><option>Energic</option><option>MAHARDIKA</option><option>Voltage</option><option>Cloudiva</option>
+                                <option>Barokah</option><option>Senior01</option><option>Senior02</option><option>Putra Arjuna</option>
+                            </select>
+                        </div>
+
+                        <div class="space-y-4">
+                            <label class="text-[9px] uppercase tracking-[0.3em] font-bold text-zinc-500">Tanggal Keberangkatan</label>
+                            <input id="travelDate" type="date" required class="bg-transparent border-b border-zinc-800 w-full py-3 outline-none text-sm [color-scheme:dark]">
+                        </div>
+
+                        <div class="space-y-4 md:col-span-2">
+                            <label class="text-[9px] uppercase tracking-[0.3em] font-bold text-zinc-500">Nama Lengkap Penumpang</label>
+                            <input id="passengerName" type="text" placeholder="Sesuai Identitas Resmi" required class="bg-transparent border-b border-zinc-800 w-full py-3 outline-none text-sm">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full btn-premium py-6 mt-12 rounded-sm uppercase tracking-[0.5em] text-[10px] shadow-xl transition-all">Dapatkan Sultan Boarding Pass</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Tiket -->
+    <div id="ticketModal" class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-black/98 backdrop-blur-2xl">
+        <div class="max-w-xl w-full">
+            <div id="ticketPrintArea" class="ticket-visual p-8 md:p-14 rounded-sm shadow-2xl relative">
+                <div class="flex justify-between items-start border-b border-amber-500/20 pb-8 mb-8">
+                    <div>
+                        <h4 class="font-brand gold-text text-2xl tracking-tighter">GAPURA TRANS JAYA</h4>
+                        <p class="text-[8px] text-zinc-500 tracking-[0.4em] uppercase mt-1">Exclusive Boarding Pass</p>
+                    </div>
+                    <div class="text-right">
+                        <p id="ticketCode" class="text-base font-bold text-white tracking-widest font-mono">GTJ-XXXXX</p>
+                    </div>
+                </div>
+
+                <div class="space-y-8 mb-10">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-[7px] text-zinc-600 uppercase tracking-widest mb-1">Penumpang</p>
+                            <p id="displayPassenger" class="text-xs font-bold text-white uppercase"></p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-[7px] text-zinc-600 uppercase tracking-widest mb-1">Unit Armada</p>
+                            <p id="displayBus" class="text-xs font-bold text-amber-500 uppercase italic"></p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-zinc-900/40 p-5 rounded-sm border border-zinc-800/50 flex justify-between items-center text-center">
+                        <div class="flex-1"><p id="displayOrigin" class="text-[9px] font-bold text-white uppercase leading-tight"></p></div>
+                        <div class="px-6 gold-text opacity-30"><i class="fas fa-bus text-xs"></i></div>
+                        <div class="flex-1"><p id="displayDestination" class="text-[9px] font-bold text-white uppercase leading-tight"></p></div>
+                    </div>
+
+                    <div class="flex justify-between items-end">
+                        <div>
+                            <p class="text-[7px] text-zinc-600 uppercase tracking-widest mb-1">Jadwal Perjalanan</p>
+                            <p id="displayDate" class="text-xs font-bold text-white"></p>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-[8px] text-green-400 font-bold uppercase tracking-widest border border-green-400/30 px-2 py-0.5">TERKONFIRMASI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t border-dashed border-amber-500/20 text-center opacity-40">
+                    <div class="w-full bg-white/10 h-10 mb-4 flex space-x-1 p-2 grayscale invert">
+                        <div class="h-full w-2 bg-black"></div><div class="h-full w-10 bg-black"></div><div class="h-full flex-grow bg-black"></div>
+                    </div>
+                    <p class="text-[7px] text-zinc-600 uppercase tracking-[0.5em]">Lapor Ke Petugas Agen Setibanya Di Lokasi</p>
+                </div>
+                
+                <div class="ticket-punch -left-[15px]"></div>
+                <div class="ticket-punch -right-[15px]"></div>
+            </div>
+            <div class="mt-8 flex gap-4 no-print">
+                <button onclick="window.print()" class="flex-1 bg-zinc-900 border border-zinc-800 hover:bg-zinc-800 py-4 text-white font-bold uppercase text-[9px] tracking-widest transition">Cetak / Simpan</button>
+                <button onclick="document.getElementById('ticketModal').classList.add('hidden')" class="flex-1 btn-premium py-4 text-[9px] tracking-widest uppercase transition">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black py-20 border-t border-zinc-900 text-center">
+        <h2 class="font-brand text-xl mb-4 tracking-[0.5em] uppercase">Gapura <span class="gold-text">Trans Jaya</span></h2>
+        <p class="text-zinc-800 text-[7px] uppercase tracking-[0.7em] font-bold">&copy; 2025 PO GAPURA TRANS JAYA. BORN TO BE ROYAL.</p>
+    </footer>
+
+    <script>
+        // Sync Dropdowns
+        const originSelect = document.getElementById('origin');
+        const destSelect = document.getElementById('destination');
+        destSelect.innerHTML = originSelect.innerHTML;
+        destSelect.options[0].text = "Pilih Terminal Tujuan";
+
+        // Form Handling
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            document.getElementById('displayPassenger').innerText = document.getElementById('passengerName').value;
+            document.getElementById('displayBus').innerText = document.getElementById('busUnit').value;
+            document.getElementById('displayOrigin').innerText = document.getElementById('origin').value;
+            document.getElementById('displayDestination').innerText = document.getElementById('destination').value;
+            document.getElementById('displayDate').innerText = new Date(document.getElementById('travelDate').value).toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            document.getElementById('ticketCode').innerText = "GTJ-" + Math.random().toString(36).substring(2, 7).toUpperCase();
+
+            const modal = document.getElementById('ticketModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        });
+
+        // Close Modal
+        window.onclick = function(e) { 
+            if(e.target == document.getElementById('ticketModal')) {
+                document.getElementById('ticketModal').classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
+
